@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="example-news" group-title="新闻",示例新闻台
+https://example.com/live/news.m3u8
+#EXTINF:-1 tvg-id="example-sports" group-title="体育",示例体育台
+https://example.com/live/sports.m3u8
